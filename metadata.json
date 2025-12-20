@@ -1,0 +1,8 @@
+{
+  "name": "madam",
+  "description": "The premier platform for medical diagnostics, anatomy exploration, and pharmaceutical intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
